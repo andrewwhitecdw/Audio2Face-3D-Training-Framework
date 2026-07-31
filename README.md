@@ -22,27 +22,27 @@
 
 ### Detailed Guides
 - **[Introduction](docs/a2f_introduction.md)**
-    - [Audio2Face-3D (A2F) Models and Integrations](docs/a2f_introduction.md/#audio2face-3d-models-and-integrations)
-    - [Training Framework High Level Overview](docs/a2f_introduction.md/#training-framework--high-level-overview)
+    - [Audio2Face-3D (A2F) Models and Integrations](docs/a2f_introduction.md#audio2face-3d-models-and-integrations)
+    - [Training Framework High Level Overview](docs/a2f_introduction.md#training-framework--high-level-overview)
 - **[Preparing Animation Data for Training](docs/preparing_animation_data.md)**
-    - [What is a Training Dataset?](docs/preparing_animation_data.md/#what-is-a-training-dataset)
-    - [Claire Sample Dataset | Step by Step Data Preparation](docs/preparing_animation_data.md/#claire-sample-dataset--step-by-step-data-preparation)
+    - [What is a Training Dataset?](docs/preparing_animation_data.md#what-is-a-training-dataset)
+    - [Claire Sample Dataset | Step by Step Data Preparation](docs/preparing_animation_data.md#claire-sample-dataset--step-by-step-data-preparation)
 - **[Training Framework](docs/training_framework.md)**
-    - [Framework Architecture](docs/training_framework.md/#framework-architecture)
-    - [Using the Framework](docs/training_framework.md/#using-the-framework)
-    - [Running the Framework](docs/training_framework.md/#running-the-framework)
-    - [Multi-Actor Support](docs/training_framework.md/#multi-actor-support)
-    - [VSCode Development and Debugging](docs/training_framework.md/#vscode-development-and-debugging--advanced)
-    - [Beginner's Guide: Detailed Setup for WSL2/Ubuntu](docs/training_framework.md/#detailed-setup-under-windows-wsl2--ubuntu--beginners-guide)
+    - [Framework Architecture](docs/training_framework.md#framework-architecture)
+    - [Using the Framework](docs/training_framework.md#using-the-framework)
+    - [Running the Framework](docs/training_framework.md#running-the-framework)
+    - [Multi-Actor Support](docs/training_framework.md#multi-actor-support)
+    - [VSCode Development and Debugging](docs/training_framework.md#vscode-development-and-debugging--advanced)
+    - [Beginner's Guide: Detailed Setup for WSL2/Ubuntu](docs/training_framework.md#detailed-setup-under-windows-wsl2--ubuntu--beginners-guide)
 - **[Configurations Guide](docs/config_details.md)**
-    - [Dataset](docs/config_details.md/#config_datasetpy)
-    - [Preprocessing](docs/config_details.md/#config_preprocpy)
-    - [Training](docs/config_details.md/#config_trainpy)
-    - [Inference](docs/config_details.md/#config_inferencepy)
+    - [Dataset](docs/config_details.md#config_datasetpy)
+    - [Preprocessing](docs/config_details.md#config_preprocpy)
+    - [Training](docs/config_details.md#config_trainpy)
+    - [Inference](docs/config_details.md#config_inferencepy)
 - **[Using Trained Models in Maya-ACE 2.0](docs/using_maya_ace.md)**
-    - [Install the plugin](docs/using_maya_ace.md/#install-the-plugin)
-    - [Load a Model made in the Training Framework](docs/using_maya_ace.md/#load-a-model-made-in-the-training-framework)
-    - [Configure the Audio2Emotion Model](docs/using_maya_ace.md/#configure-the-audio2emotion-model)
+    - [Install the plugin](docs/using_maya_ace.md#install-the-plugin)
+    - [Load a Model made in the Training Framework](docs/using_maya_ace.md#load-a-model-made-in-the-training-framework)
+    - [Configure the Audio2Emotion Model](docs/using_maya_ace.md#configure-the-audio2emotion-model)
 
 ## Prerequisites
 
@@ -74,7 +74,7 @@ In this guide, you will learn to:
 - Deploy the trained model into a usable format.
 - Test the new model by running an inference.
 
-**Note**: If you are not familiar with Linux and are working on a Windows system, please refer to the [Detailed Setup Under Windows (WSL2 / Ubuntu)](docs/training_framework.md/#detailed-setup-under-windows-wsl2--ubuntu--beginners-guide) section in the [Training Framework](docs/training_framework.md) page.
+**Note**: If you are not familiar with Linux and are working on a Windows system, please refer to the [Detailed Setup Under Windows (WSL2 / Ubuntu)](docs/training_framework.md#detailed-setup-under-windows-wsl2--ubuntu--beginners-guide) section in the [Training Framework](docs/training_framework.md) page.
 
 ### 1. Clone Repository
 
